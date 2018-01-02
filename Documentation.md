@@ -5,7 +5,7 @@
 ## Effects
  
 ### Request document
-Request a document.
+Request a html document from a website.
  
 ```java
 request document from url "http://www.google.com"
