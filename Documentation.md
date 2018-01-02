@@ -1,0 +1,129 @@
+## Summary
+  * [Effects](#effects)
+  * [Expressions](#expressions)
+ 
+## Effects
+ 
+### Request document
+Request a document.
+ 
+```java
+request document from url "http://www.google.com"
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+request [html] doc[ument] (of|from) [url] %string%
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0-BETA</td>
+</table>
+
+## Expressions
+ 
+### Attribute of element
+Get the specified attribute of an element.
+ 
+```java
+set {_attribute} to attribute "abs:href" of element {_element}
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] attribute %string% of [[html] element] %htmlelement%
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0-BETA</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>Text</td>
+  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
+  <td>none</td>
+</table>
+ 
+---
+ 
+### Elements from document
+Get the specified elements of a document.
+ 
+```java
+set {_elements::*} to elements "a[href]" of document {_document}
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] element[s] %string% (of|from) [[html] doc[ument]] %htmldocument%
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0-BETA</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>htmlelement</td>
+  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
+  <td>none</td>
+</table>
+ 
+---
+ 
+### Last received document
+Get the last document received from the document request effect.
+ 
+```java
+set {_document} to last received html document
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] [last[ly]] [received] [html] doc[ument]
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0-BETA</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>htmldocument</td>
+  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
+  <td>none</td>
+</table>
+ 
+---
+ 
+### Tag name of element
+Get the tag name of an element.
+ 
+```java
+set {_tag} to html tag of element {_element}
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] [html] tag [name] of %htmlelement%
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0-BETA</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>Text</td>
+  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
+  <td>none</td>
+</table>
