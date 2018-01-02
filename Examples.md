@@ -3,8 +3,8 @@ Send me a DM on Discord for your examples!
 
 ---
 
-Example by the author:
 ```java
+# An example by me.
 command skraper-test:
     trigger:
         request doc from "http://www.google.com"
