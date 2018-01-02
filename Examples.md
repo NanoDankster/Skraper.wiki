@@ -2,6 +2,7 @@ You can send me a direct message on Discord (**`Nano#1334`**) for your examples!
 
 ---
 
+##### Example 1
 ```vb
 # An example by me.
 command /skraper:
