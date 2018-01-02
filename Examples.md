@@ -1,15 +1,13 @@
-Send me a DM on Discord for your examples!
-"Nano#1334"
+You can send me a direct message on Discord (**`Nano#1334`**) for your examples!
 
 ---
 
-```java
+```vb
 # An example by me.
-command skraper-test:
+command /skraper:
     trigger:
-        request doc from "http://www.google.com"
+        request document from "https://www.google.com"
         set {_document} to last received doc
-        set {_elements::*} to elements "a[href]" of doc {_document}
-        loop {_elements::*}:
+        loop elements "a[href]" of doc {_document}:
             send "Tag: %html tag name of loop-value% - Link: %attribute ""abs:href"" of loop-value%"
 ```
