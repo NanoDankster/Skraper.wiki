@@ -54,7 +54,7 @@ set {_attribute} to attribute "abs:href" of element {_element}
  
 ### Elements from document
 Get the specified elements of a document.
- 
+See https://jsoup.org/apidocs/org/jsoup/select/Selector.html
 ```java
 set {_elements::*} to elements "a[href]" of document {_document}
 ```
