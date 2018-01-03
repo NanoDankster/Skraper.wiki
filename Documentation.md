@@ -52,16 +52,17 @@ set {_attribute} to attribute "abs:href" of element {_element}
  
 ---
  
-### Elements from document
-Get the specified elements of a document.
-See https://jsoup.org/apidocs/org/jsoup/select/Selector.html
+### Elements from document or element
+Get the specified elements of a document or an element.
+ 
 ```java
 set {_elements::*} to elements "a[href]" of document {_document}
+set {_elements::*} to elements "a[href]" of element {_element}
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] element[s] %string% (of|from) [[html] doc[ument]] %htmldocument%
+[the] element[s] %string% (of|from) (0¦[[html] doc[ument]] %-htmldocument%|1¦[[html] element] %-htmlelement%)
 ```
  
 </p></details>
@@ -122,6 +123,32 @@ set {_tag} to html tag of element {_element}
 <table>
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0-BETA</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>Text</td>
+  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
+  <td>none</td>
+</table>
+ 
+---
+ 
+### Text of element
+Get the text of an element.
+ 
+```java
+set {_text} to html text of element {_element}
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] [html] text of %htmlelement%
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
   <th><div title="What type it returns">Return type</div</th>
   <td>Text</td>
   <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
