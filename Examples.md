@@ -4,11 +4,13 @@ You can send me a direct message on Discord (**`Nano#1334`**) for your examples!
 
 ##### Example 1
 ```vb
-# An example by Nano
-command /skraper:
+command skraper:
     trigger:
-        request document from "https://www.google.com"
-        set {_document} to last received doc
-        loop elements "a[href]" of doc {_document}:
-            send "Tag: %html tag name of loop-value% - Link: %attribute ""abs:href"" of loop-value%"
+        set {_url} to "https://www.youtube.com/results?search_query=KAYNAK"
+        set {_agent} to "Mozilla/5.0"
+        set {_timeout} to 10000
+        set {_referer} to "https://www.google.com"
+        request document from {_url} with user agent {_agent} and timeout {_timeout} and referrer {_referer}
+        set {_doc} to last received document
+        send {_doc}
 ```
