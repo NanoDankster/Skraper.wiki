@@ -5,15 +5,15 @@
 ## Effects
  
 ### Request document
-Request a html document from a website.
+Request a html document from a website with optional user agent, timeout and referer.
  
 ```java
-request document from url "http://www.google.com"
+request document from {_url} with user agent {_agent} and timeout {_timeout} and referrer {_referer}
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-request [html] doc[ument] (of|from) [url] %string%
+request [html] doc[ument] (of|from) [url] %string% [(with|using) user agent %-string% [and] timeout %-integer% [and] refer[r]er %-string%]
 ```
  
 </p></details>
