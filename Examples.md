@@ -16,7 +16,7 @@ command /skraper <text>:
         send {_doc}
 ```
 
-##### Example 1
+##### Example 2
 ```vb
 command skraper:
     trigger:
